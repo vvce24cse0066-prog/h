@@ -1,3 +1,6 @@
 print("Hello")
 print("Hi")
 print("h")
+print("Hel7lo")
+print("Hi8")
+print("h9")
